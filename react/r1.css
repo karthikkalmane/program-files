@@ -1,0 +1,12 @@
+/* Container styling */
+.container {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: wheat;
+    margin: 20px;
+  }
+  /* List styling */
+  .country-list {
+    list-style-type: none;
+    padding: 0;
+  }
